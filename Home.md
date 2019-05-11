@@ -114,6 +114,10 @@
 
 - [2019年-前端日记](https://github.com/qianguyihao/Web/blob/master/17-%E5%89%8D%E7%AB%AF%E7%BB%BC%E5%90%88/2019%E5%B9%B4-%E5%89%8D%E7%AB%AF%E6%97%A5%E8%AE%B0.md)
 
+## 18-推荐链接
+
+- [01-2019年Web前端最新导航](https://github.com/qianguyihao/Web/blob/master/18-%E6%8E%A8%E8%8D%90%E9%93%BE%E6%8E%A5/01-2019%E5%B9%B4Web%E5%89%8D%E7%AB%AF%E6%9C%80%E6%96%B0%E5%AF%BC%E8%88%AA.md)
+
 
 [查看更多...](https://github.com/qianguyihao/Web)
 
